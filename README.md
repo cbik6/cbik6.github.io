@@ -1,18 +1,21 @@
-# BYUI DS Portfolio Template
-## Building a Quarto Portfolo
+# Clark Bikman — Data Science Portfolio
 
-A template for a portfolio developed with Quarto and hosted on GitHub.
+🌐 **Live site:** https://cbik6.github.io
 
-This is all configured so you only need to edit the source files in Quarto (.qmd). The website is generated and hosted automatically by GitHub.
+This repository holds my personal data science portfolio: my resume and the projects I've done outside the classroom.
 
-## Using this template
+## Contents
 
-1. Click on green button "Use this Tempalte" -> "Create a new Repo"
+| Page | Description |
+|---|---|
+| [Home](https://cbik6.github.io) | About me |
+| [Resume](https://cbik6.github.io/resume.html) | Education, experience, and skills |
+| [Projects](https://cbik6.github.io/projects.html) | Data science projects |
 
-1. Choose a name for your repository
+## How it's built
 
-1. Important: check 'Include all branches' when creating the repository (because we will need the gh-pages branch to host the website).
+- Written in [Quarto](https://quarto.org) (`.qmd` files)
+- Rendered locally to the `docs/` folder with `quarto render`
+- Hosted on GitHub Pages from the `main` branch, `/docs` folder
 
-1. Once your repo is created, remember to update the links to your GitHub repo in _quarto.yml, replacing every instance 'your_name'.
-
-1. The first time you publish to your repo use this command line string `quarto publish gh-pages` in the vs code terminal.
+To update the site: edit the `.qmd` files, run `quarto render`, then commit and push.

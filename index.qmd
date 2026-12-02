@@ -1,10 +1,16 @@
 ---
-title: "about me"
-subtitle: "my data science portfolio"
-# use quarto markdown to 
+title: "Clark Bikman"
+subtitle: "Data Science Portfolio"
+toc: false
 ---
 
-# Title 1 Header
-## Title 2 Header
+Welcome! This site collects my data science work: my resume and the projects I've built outside the classroom.
 
-[MarkDown Basics](https://quarto.org/docs/authoring/markdown-basics.html#links-images)
+## What you'll find here
+
+- **[Resume](resume.qmd)**: my education, experience, and technical skills
+- **[Projects](projects.qmd)**: data cleaning, analysis, visualization, and machine learning work
+
+## Connect
+
+- GitHub: [github.com/cbik6](https://github.com/cbik6)
