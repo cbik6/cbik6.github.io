@@ -1,42 +1,47 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - fonts/
+    - .nojekyll
 
 website:
-  title: "Clark Bikman | Data Science Portfolio"
-  favicon: Images/favicon.png
-  back-to-top-navigation: true
+  title: "Clark Bikman"
+  description: "Staff accountant at Shreeve Landry CPAs and BYU–Idaho accounting graduate (December 2026) who builds bookkeeping and tie-out software."
+  favicon: Images/favicon.svg
   site-url: https://cbik6.github.io
   repo-url: https://github.com/cbik6/cbik6.github.io
-
-  page-footer:
-    border: true
-    left: "© 2026 Clark Bikman"
-    right:
-      - icon: linkedin
-        href: https://www.linkedin.com/in/clark-bikman/
-      - icon: github
-        href: https://github.com/cbik6
+  open-graph: true
 
   navbar:
-    background: primary
-    search: true
-    right:
-      - text: "Home"
-        file: index.qmd
+    background: light
+    search: false
+    collapse-below: md
+    left:
       - text: "Resume"
         file: resume.qmd
       - text: "Projects"
         file: projects.qmd
+    right:
       - icon: linkedin
         href: https://www.linkedin.com/in/clark-bikman/
+        aria-label: "LinkedIn profile"
       - icon: github
+        href: https://github.com/cbik6
+        aria-label: "GitHub profile"
+
+  page-footer:
+    left: "© 2026 Clark Bikman"
+    right:
+      - text: "LinkedIn"
+        href: https://www.linkedin.com/in/clark-bikman/
+      - text: "GitHub"
         href: https://github.com/cbik6
 
 format:
   html:
-    theme:
-      light: flatly
-      dark: darkly
-    css: styles.css
-    toc: true
+    theme: [default, ledger.scss]
+    toc: false
+    smooth-scroll: true
+    anchor-sections: false
+    link-external-newwindow: false

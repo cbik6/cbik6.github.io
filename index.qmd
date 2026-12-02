@@ -1,25 +1,124 @@
 ---
-title: "Clark Bikman"
-subtitle: "Accounting · Data · Software"
-toc: false
+pagetitle: "Clark Bikman | Accounting and Software"
+description: "Staff accountant at Shreeve Landry CPAs and BYU–Idaho accounting graduate (December 2026) who builds bookkeeping and tie-out software."
+page-layout: custom
+body-classes: home-page
 ---
 
-I'm an accounting student at **Brigham Young University–Idaho** (B.S. Accounting, graduating December 2026) and a Staff Accountant at **Shreeve Landry CPAs**. I plan to begin the CPA exam in 2027.
+```{=html}
+<section class="hero on-ledger" aria-labelledby="hero-name">
+  <div class="wrap">
+    <div>
+      <h1 id="hero-name">Clark Bikman</h1>
+      <p class="lede">Staff accountant who builds the software that makes the numbers tie out.</p>
+      <ul class="creds">
+        <li>Staff Accountant, Shreeve Landry CPAs</li>
+        <li>B.S. Accounting, BYU–Idaho, December 2026</li>
+        <li>CPA exam starting 2027 · Open to relocation</li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn-ledger solid" href="https://www.linkedin.com/in/clark-bikman/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>Message me on LinkedIn</a>
+        <a class="btn-ledger line" href="projects.html">See my projects</a>
+        <a class="btn-ledger line" href="resume.html">Read my resume</a>
+      </div>
+    </div>
 
-Most of my work sits where accounting meets data. I've prepared 900+ tax returns, and along the way I started building tools that make financial data easier to trust and use. These include a tie-out tool used in client work at my firm, an open-source double-entry bookkeeping app, and studio management software with built-in financial reporting.
+    <div class="sheet">
+      <div class="sheet-head">
+        <div>
+          <h2>Schedule of selected results</h2>
+          <p>Shreeve Landry CPAs and BYU–Idaho, 2024–2026</p>
+        </div>
+        <span class="initials" aria-label="Prepared by Clark Bikman">CB</span>
+      </div>
+      <ol>
+<li><a href="resume.html#shreeve-landry"><span class="item">Tax returns prepared over three seasons</span><span class="fig">900+</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:420ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
+<li><a href="resume.html#shreeve-landry"><span class="item">New engagements I quoted in 2026</span><span class="fig">52</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:500ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
+<li><a href="resume.html#shreeve-landry"><span class="item">Close rate on those quotes</span><span class="fig">88%</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:565ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
+<li><a href="resume.html#shreeve-landry"><span class="item">New revenue from them, through October</span><span class="fig">$19,855</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:645ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
+<li><a href="resume.html#shreeve-landry"><span class="item">Recurring payroll client I brought on, per year</span><span class="fig">$6,000</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:705ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
+<li><a href="projects.html#consulting"><span class="item">Survey responses analyzed for a national restaurant chain</span><span class="fig">2,500+</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:790ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
+<li><a href="resume.html#education"><span class="item">Cumulative GPA, B.S. Accounting</span><span class="fig">3.67</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:850ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
+      </ol>
+      <p class="legend"><svg class="tick" viewBox="0 0 18 18" aria-hidden="true"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg>Agreed to resume without exception. Select a line to see the source.</p>
+    </div>
+  </div>
+</section>
 
-This portfolio shows that work.
+<section class="band" aria-labelledby="career">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="career">Career by year</h2>
+      <a href="resume.html">Full resume</a>
+    </div>
+    <div class="periods" role="table" aria-label="Roles held each year, 2024 to 2026">
+      <div class="row head" role="row"><span role="columnheader">Organization</span><span class="yr" role="columnheader">2024</span><span class="yr" role="columnheader">2025</span><span class="yr" role="columnheader">2026</span></div>
+      <div class="row" role="row"><span class="org" role="rowheader">Shreeve Landry CPAs<small>Orem, Utah · remote</small></span><span role="cell">Accounting Intern</span><span role="cell">Junior Staff Accountant</span><span class="up" role="cell">Staff Accountant</span></div>
+      <div class="row" role="row"><span class="org" role="rowheader">Ledger Works LLC<small>Bookkeeping practice</small></span><span class="nil" role="cell">—</span><span role="cell">Founder, from March</span><span role="cell">Founder</span></div>
+      <div class="row" role="row"><span class="org" role="rowheader">Shuttrflow LLC<small>Studio software</small></span><span class="nil" role="cell">—</span><span class="nil" role="cell">—</span><span role="cell">Founder, from October</span></div>
+      <div class="row" role="row"><span class="org" role="rowheader">BYU–Idaho<small>B.S. Accounting</small></span><span role="cell">Student</span><span role="cell">Student</span><span class="up" role="cell">Graduates December</span></div>
+      <hr class="total-rule">
+    </div>
+  </div>
+</section>
 
-## Highlights
+<section class="band" aria-labelledby="built">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="built">Things I've built</h2>
+      <a href="projects.html">All project details</a>
+    </div>
+    <div class="work">
+      <article class="work-item work-feature">
+        <div>
+          <h3>Bucketbook</h3>
+          <span class="tools">TypeScript · PostgreSQL · Docker</span>
+        </div>
+        <div>
+          <p>An open-source double-entry bookkeeping app. Bank feeds land in a review queue, reconciliation is built in, and the database refuses any entry that doesn't balance.</p>
+          <div class="links">
+            <a class="go" href="projects.html#bucketbook">Read the write-up</a>
+            <a class="go" href="https://github.com/cbik6/bucketbook">Code on GitHub</a>
+          </div>
+        </div>
+        <figure>
+          <img src="Images/spending.png" alt="Bucketbook spending report: monthly spending by category as a stacked bar chart above a table of totals" width="1440" height="900" loading="lazy">
+          <figcaption>Spending report, shown with the app's built-in demo data.</figcaption>
+        </figure>
+      </article>
+      <article class="work-item">
+        <div><h3>Shuttrflow</h3><span class="tools">shuttrflow.com</span></div>
+        <p>Studio software for photographers with bookkeeping built in. It posts payments automatically and produces the P&amp;L, balance sheet, and sales tax reports.</p>
+        <a class="go" href="projects.html#shuttrflow">Details</a>
+      </article>
+      <article class="work-item">
+        <div><h3>Tie-out tool</h3><span class="tools">Shreeve Landry CPAs</span></div>
+        <p>An internal app I built for the firm, used in client work.</p>
+        <a class="go" href="projects.html#tie-out">Details</a>
+      </article>
+      <article class="work-item">
+        <div><h3>Restaurant go-to-market</h3><span class="tools">Student consulting team</span></div>
+        <p>2,500+ survey responses, a subscription meal pass with break-even unit economics, and a rollout plan for a national chain.</p>
+        <a class="go" href="projects.html#consulting">Details</a>
+      </article>
+    </div>
+  </div>
+</section>
 
-- **[Bucketbook](projects.qmd#bucketbook)**: an open-source, self-hosted double-entry bookkeeping app with bank feeds, reconciliation, and reports
-- **[Shuttrflow](projects.qmd#shuttrflow)**: studio management software for photographers, with bookkeeping that produces P&L, balance sheet, and sales tax reports automatically
-- **[Consumer survey analysis](projects.qmd#consulting)**: 2,500+ survey responses analyzed for a national quick-service restaurant chain
-
-## Tools I use
-
-Python · Power BI · Tableau · Quarto · Excel · QuickBooks · NetSuite
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/clark-bikman/) · [GitHub](https://github.com/cbik6) · Based in Rexburg, Idaho and open to relocation
+<section class="closing on-ledger" aria-labelledby="talk">
+  <div class="wrap">
+    <div>
+      <h2 id="talk">Let's talk.</h2>
+      <p>I graduate in December 2026, start the CPA exam in 2027, and am open to relocating.</p>
+      <div class="btn-row">
+        <a class="btn-ledger solid" href="https://www.linkedin.com/in/clark-bikman/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>Message me on LinkedIn</a>
+        <a class="btn-ledger line" href="resume.html">Read my resume</a>
+      </div>
+    </div>
+    <div class="signoff" aria-hidden="true">
+      <div><span>Prepared by</span><span class="initials">CB</span></div>
+      <div><span>Reviewed by</span><span class="blank"></span></div>
+    </div>
+  </div>
+</section>
+```

@@ -1,49 +1,78 @@
 ---
 title: "Projects"
+subtitle: "Software and analysis I've built outside the classroom"
+pagetitle: "Projects | Clark Bikman"
+description: "Bucketbook, Shuttrflow, a firm tie-out tool, and a restaurant go-to-market analysis by Clark Bikman."
+body-classes: inner
 ---
 
-Work I've done outside the classroom, where accounting, data, and software meet.
+::: {#bucketbook .wp}
+## Bucketbook
 
-## Bucketbook {#bucketbook}
+[Open-source double-entry bookkeeping app · Nov 2026 – Present]{.wp-sub}
 
-**Open-source, self-hosted double-entry bookkeeping app** · `November 2026 – Present`  
-[Source code on GitHub](https://github.com/cbik6/bucketbook)
+Purpose
+: Bookkeeping for households and small businesses that runs on your own server.
 
-Bucketbook is bookkeeping software for households and small businesses that runs on your own server. It keeps books with real double-entry accounting and pulls in bank data that you review before it posts.
+Controls
+: The database itself refuses any transaction that doesn't balance. Posted entries are never edited in place, and every change is logged.
 
-- **Data integrity built in:** the database itself rejects any transaction that doesn't balance. Posted entries are never edited in place, and every change is recorded in an audit log.
-- **Bank data pipeline:** transactions come in through SimpleFIN bank feeds, CSV files, or PDF statements. They wait in a review queue where rules suggest categories and match transfers between accounts.
-- **Reporting:** Profit and Loss, Balance Sheet, Budget vs. Actuals, spending trends, and net worth, with drill-down and CSV export
-- **Also included:** reconciliation against bank statements, loan amortization schedules, monthly budgets, and savings "buckets" that split one bank account into goals
+Bank data
+: Transactions arrive through SimpleFIN bank feeds, CSV files, or PDF statements. They wait in a review queue where rules suggest categories and match transfers.
 
-**Tools:** TypeScript, Next.js, PostgreSQL, Docker, Playwright and Vitest for testing
+Reports
+: Profit and Loss, Balance Sheet, Budget vs. Actuals, spending trends, and net worth, with drill-down and CSV export.
 
-![Monthly spending by category (demo data)](Images/spending.png)
+Tools
+: TypeScript, Next.js, PostgreSQL, Docker, Playwright, Vitest
 
-![The review queue: bank transactions with suggested categories, waiting for approval (demo data)](Images/review-queue.png)
+Links
+: [Source code on GitHub](https://github.com/cbik6/bucketbook)
 
-## Shuttrflow {#shuttrflow}
+![The review queue: bank transactions with suggested categories wait for approval before they post. Shown with the app's demo data.](Images/review-queue.png){fig-alt="Bucketbook review queue listing bank transactions with dates, payees, suggested categories, amounts, and Add or Match buttons"}
+:::
 
-**Studio management software for photographers** · `October 2026 – Present`  
-[shuttrflow.com](https://shuttrflow.com)
+::: {#shuttrflow .wp}
+## Shuttrflow
 
-Shuttrflow started as a platform I built for Rylee Bikman Photography. It replaced QuickBooks and four other paid tools, and I grew it into a product for other photographers.
+[Studio management software for photographers · Oct 2026 – Present]{.wp-sub}
 
-- Covers bookings, contracts, invoicing, and client galleries in one place
-- Includes bookkeeping that posts payments automatically and produces P&L, balance sheet, and sales tax reports
+Purpose
+: Run a photography studio's bookings, contracts, invoicing, and client galleries in one place.
 
-## Small Business Consulting Project {#consulting}
+Origin
+: Built first for Rylee Bikman Photography, where it replaced QuickBooks and four other paid tools.
 
-**Go-to-market strategy for a national quick-service restaurant chain** · `September 2026 – December 2026`
+Bookkeeping
+: Posts payments automatically and produces P&L, balance sheet, and sales tax reports.
 
-I was part of a four-person student consulting team building a strategy to grow the client's in-store sales.
+Links
+: [shuttrflow.com](https://shuttrflow.com)
+:::
 
-- **Survey analysis:** analyzed 2,500+ consumer survey responses using AI-assisted cross-tabs and found a gap between brand awareness and actual visits
-- **Unit economics:** co-developed a subscription meal pass with pricing, break-even unit economics, and a phased rollout plan
-- **Deliverables:** a go-to-market guidebook, a partnership strategy, and promotional materials for the client
+::: {#tie-out .wp}
+## Firm tie-out tool
 
-## Firm Tie-Out Tool
+[Internal app · Shreeve Landry CPAs]{.wp-sub}
 
-**Internal app at Shreeve Landry CPAs**
+Purpose
+: One of the internal apps I build for the firm, used in client work.
+:::
 
-I build internal apps for the firm, including a tie-out tool used in client work.
+::: {#consulting .wp}
+## Restaurant go-to-market strategy
+
+[Small Business Consulting Project, BYU–Idaho · Sept 2026 – Dec 2026]{.wp-sub}
+
+Client
+: A national quick-service restaurant chain that wanted to grow in-store sales. I worked on a four-person student consulting team.
+
+Analysis
+: 2,500+ consumer survey responses analyzed with AI-assisted cross-tabs. The finding: a gap between how many people knew the brand and how many visited.
+
+Proposal
+: A subscription meal pass, with pricing, break-even unit economics, and a phased rollout plan.
+
+Delivered
+: A go-to-market guidebook, a partnership strategy, and promotional materials.
+:::

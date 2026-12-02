@@ -1,75 +1,123 @@
 ---
 title: "Clark Bikman"
-subtitle: "Resume"
+subtitle: "Staff Accountant · Rexburg, Idaho · Open to relocation"
+pagetitle: "Resume | Clark Bikman"
+description: "Resume of Clark Bikman: B.S. Accounting at BYU–Idaho and Staff Accountant at Shreeve Landry CPAs."
+body-classes: inner
 ---
 
-Rexburg, Idaho (Open to Relocation) · [LinkedIn](https://www.linkedin.com/in/clark-bikman/) · [GitHub](https://github.com/cbik6)
+::: {.btn-row .page-actions}
+[Message me on LinkedIn](https://www.linkedin.com/in/clark-bikman/){.btn-ledger .solid}
+[GitHub](https://github.com/cbik6){.btn-ledger .line}
+:::
 
-## Education
+## Education {#education}
 
-**Brigham Young University–Idaho**, Rexburg, Idaho  
-*Bachelor of Science, Accounting* · GPA 3.67 · `September 2021 – December 2026`
+::: entry
+::: when-row
+### Brigham Young University–Idaho
+[Sept 2021 – Dec 2026]{.when}
+:::
+[Rexburg, Idaho]{.place}
 
-- CPA Exam: planning to begin in 2027
+- B.S. Accounting · GPA [3.67]{.fig-hl}
+- CPA exam: planning to begin in 2027
 - Student Accounting Society, Chief Advertising Officer (2023–2024)
+:::
 
-## Skills
+## Experience {#experience}
 
-| Area | Skills |
-|---|---|
-| **Data** | Python, Power BI, Tableau, Quarto |
-| **Software** | Excel, QuickBooks, NetSuite, ProConnect |
-| **Accounting** | Bookkeeping, Financial Accounting, GAAP, Payroll |
-| **Tax** | Individual, Business, Trust, Nonprofit, and Gift Returns |
-
-## Professional Experience
-
+::: {#shreeve-landry .entry}
 ### Shreeve Landry Certified Public Accountants
-Orem, Utah (Remote)
+[Orem, Utah · Remote]{.place}
 
-*Staff Accountant* · `January 2026 – Present`  
-*Junior Staff Accountant* · `January 2025 – December 2025`  
-*Accounting Intern* · `January 2024 – December 2024`
+::: roles
+- Staff Accountant [Jan 2026 – Present]{.when}
+- Junior Staff Accountant [Jan 2025 – Dec 2025]{.when}
+- Accounting Intern [Jan 2024 – Dec 2024]{.when}
+:::
 
-- Prepared 900+ tax returns over three seasons, including individual, business, trust, nonprofit, and gift returns
-- Quoted 52 new engagements in 2026 with an 88% close rate, bringing in $19,855 in new revenue through October
-- Meet with new and existing clients to scope work, onboard engagements, and serve as their primary point of contact
-- Manage payroll from data entry through tax reporting, including a recurring client I brought on worth $6,000 per year
-- Build internal apps for the firm, including a tie-out tool used in client work
+- Prepared [900+]{.fig-hl} tax returns over three seasons: individual, business, trust, nonprofit, and gift
+- Quoted [52]{.fig-hl} new engagements in 2026 with an [88%]{.fig-hl} close rate, bringing in [$19,855]{.fig-hl} in new revenue through October
+- Meet with new and existing clients to scope work, onboard engagements, and serve as their primary contact
+- Manage payroll from data entry through tax reporting, including a recurring client I brought on worth [$6,000]{.fig-hl} per year
+- Build internal apps for the firm, including a [tie-out tool](projects.qmd#tie-out) used in client work
+:::
 
-## Entrepreneurial Experience
+## Ventures {#ventures}
 
-### Founder, Shuttrflow LLC ([shuttrflow.com](https://shuttrflow.com))
-Rexburg, Idaho · `October 2026 – Present`
+::: {#shuttrflow .entry}
+::: when-row
+### Founder, Shuttrflow LLC
+[Oct 2026 – Present]{.when}
+:::
+[Rexburg, Idaho · [shuttrflow.com](https://shuttrflow.com)]{.place}
 
-- Built studio management software for photographers covering bookings, contracts, invoicing, and galleries
+- Built studio management software for photographers: bookings, contracts, invoicing, and galleries
 - Designed built-in bookkeeping that posts payments automatically and produces P&L, balance sheet, and sales tax reports
 - Grew it from a platform built for Rylee Bikman Photography that replaced QuickBooks and four other paid tools
+:::
 
+::: {#ledger-works .entry}
+::: when-row
 ### Founder, Ledger Works LLC
-Provo, Utah · `March 2025 – Present`
+[Mar 2025 – Present]{.when}
+:::
+[Provo, Utah]{.place}
 
-- Provide monthly bookkeeping for two small-business clients, including transaction categorization and reconciliations
+- Provide monthly bookkeeping for [two]{.fig-hl} small-business clients, including transaction categorization and reconciliations
 - Performed QuickBooks cleanups, resolving multi-year duplicated transactions and unmatched payments
+:::
 
+::: entry
+::: when-row
 ### Owner, Bikman's Lawn Service and Clark Auto Detailing
-Stirling, Alberta · `May 2016 – August 2021`
+[May 2016 – Aug 2021]{.when}
+:::
+[Stirling, Alberta]{.place}
 
 - Ran a lawn care business for five years and launched a local ceramic coating service; sold both before college
+:::
 
-## Additional Experience
+## Additional experience
 
+::: entry
+::: when-row
 ### Third Key Holder, Jiffy Lube
-Snohomish, Washington · `July 2025 – August 2025`
+[Jul 2025 – Aug 2025]{.when}
+:::
+[Snohomish, Washington]{.place}
 
 - Hired directly into a key holder role, trusted to open and close the store
 - Supervised technicians during shifts, with authority to address conduct issues in line with company policy
+:::
 
-### Delivery and Moving Crew Coordinator, Brigham Young University–Idaho
-Rexburg, Idaho · `August 2023 – December 2023`
+::: entry
+::: when-row
+### Delivery and Moving Crew Coordinator, BYU–Idaho
+[Aug 2023 – Dec 2023]{.when}
+:::
+[Rexburg, Idaho]{.place}
 
-- Coordinated and secured campus deliveries, including new servers valued at over $2.1 million
+- Coordinated and secured campus deliveries, including new servers valued at over [$2.1 million]{.fig-hl}
+:::
+
+## Skills {#skills}
+
+::: skills
+Tax
+: Individual, business, trust, nonprofit, and gift returns
+
+Accounting
+: Bookkeeping, financial accounting, GAAP, payroll
+
+Software
+: QuickBooks, NetSuite, ProConnect, Excel
+
+Data
+: Python, Power BI, Tableau, Quarto
+:::
 
 ## Projects
 
-See the [Projects](projects.qmd) page for details on Bucketbook, Shuttrflow, and the Small Business Consulting Project.
+Write-ups of [Bucketbook](projects.qmd#bucketbook), [Shuttrflow](projects.qmd#shuttrflow), the [firm tie-out tool](projects.qmd#tie-out), and the [restaurant consulting project](projects.qmd#consulting) are on the [Projects](projects.qmd) page.
