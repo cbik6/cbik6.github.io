@@ -4,34 +4,111 @@
     "href": "index.html",
     "title": "Clark Bikman",
     "section": "",
-    "text": "Welcome! This site collects my data science work: my resume and the projects I’ve built outside the classroom."
+    "text": "I’m an accounting student at Brigham Young University–Idaho (B.S. Accounting, graduating December 2026) and a Staff Accountant at Shreeve Landry CPAs. I plan to begin the CPA exam in 2027.\nMost of my work sits where accounting meets data. I’ve prepared 900+ tax returns, and along the way I started building tools that make financial data easier to trust and use. These include a tie-out tool used in client work at my firm, an open-source double-entry bookkeeping app, and studio management software with built-in financial reporting.\nThis portfolio shows that work."
   },
   {
-    "objectID": "index.html#what-youll-find-here",
-    "href": "index.html#what-youll-find-here",
+    "objectID": "index.html#highlights",
+    "href": "index.html#highlights",
     "title": "Clark Bikman",
-    "section": "What you’ll find here",
-    "text": "What you’ll find here\n\nResume: my education, experience, and technical skills\nProjects: data cleaning, analysis, visualization, and machine learning work"
+    "section": "Highlights",
+    "text": "Highlights\n\nBucketbook: an open-source, self-hosted double-entry bookkeeping app with bank feeds, reconciliation, and reports\nShuttrflow: studio management software for photographers, with bookkeeping that produces P&L, balance sheet, and sales tax reports automatically\nConsumer survey analysis: 2,500+ survey responses analyzed for a national quick-service restaurant chain"
+  },
+  {
+    "objectID": "index.html#tools-i-use",
+    "href": "index.html#tools-i-use",
+    "title": "Clark Bikman",
+    "section": "Tools I use",
+    "text": "Tools I use\nPython · Power BI · Tableau · Quarto · Excel · QuickBooks · NetSuite"
   },
   {
     "objectID": "index.html#connect",
     "href": "index.html#connect",
     "title": "Clark Bikman",
     "section": "Connect",
-    "text": "Connect\n\nGitHub: github.com/cbik6"
+    "text": "Connect\nLinkedIn · GitHub · Based in Rexburg, Idaho and open to relocation"
   },
   {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Projects I’ve worked on outside of coursework, including club, personal, and competition work.\nProjects coming soon.\n\n\n\n Back to top"
+    "text": "Work I’ve done outside the classroom, where accounting, data, and software meet."
+  },
+  {
+    "objectID": "projects.html#bucketbook",
+    "href": "projects.html#bucketbook",
+    "title": "Projects",
+    "section": "Bucketbook",
+    "text": "Bucketbook\nOpen-source, self-hosted double-entry bookkeeping app · November 2026 – Present\nSource code on GitHub\nBucketbook is bookkeeping software for households and small businesses that runs on your own server. It keeps books with real double-entry accounting and pulls in bank data that you review before it posts.\n\nData integrity built in: the database itself rejects any transaction that doesn’t balance. Posted entries are never edited in place, and every change is recorded in an audit log.\nBank data pipeline: transactions come in through SimpleFIN bank feeds, CSV files, or PDF statements. They wait in a review queue where rules suggest categories and match transfers between accounts.\nReporting: Profit and Loss, Balance Sheet, Budget vs. Actuals, spending trends, and net worth, with drill-down and CSV export\nAlso included: reconciliation against bank statements, loan amortization schedules, monthly budgets, and savings “buckets” that split one bank account into goals\n\nTools: TypeScript, Next.js, PostgreSQL, Docker, Playwright and Vitest for testing\n\n\n\nMonthly spending by category (demo data)\n\n\n\n\n\nThe review queue: bank transactions with suggested categories, waiting for approval (demo data)"
+  },
+  {
+    "objectID": "projects.html#shuttrflow",
+    "href": "projects.html#shuttrflow",
+    "title": "Projects",
+    "section": "Shuttrflow",
+    "text": "Shuttrflow\nStudio management software for photographers · October 2026 – Present\nshuttrflow.com\nShuttrflow started as a platform I built for Rylee Bikman Photography. It replaced QuickBooks and four other paid tools, and I grew it into a product for other photographers.\n\nCovers bookings, contracts, invoicing, and client galleries in one place\nIncludes bookkeeping that posts payments automatically and produces P&L, balance sheet, and sales tax reports"
+  },
+  {
+    "objectID": "projects.html#consulting",
+    "href": "projects.html#consulting",
+    "title": "Projects",
+    "section": "Small Business Consulting Project",
+    "text": "Small Business Consulting Project\nGo-to-market strategy for a national quick-service restaurant chain · September 2026 – December 2026\nI was part of a four-person student consulting team building a strategy to grow the client’s in-store sales.\n\nSurvey analysis: analyzed 2,500+ consumer survey responses using AI-assisted cross-tabs and found a gap between brand awareness and actual visits\nUnit economics: co-developed a subscription meal pass with pricing, break-even unit economics, and a phased rollout plan\nDeliverables: a go-to-market guidebook, a partnership strategy, and promotional materials for the client"
+  },
+  {
+    "objectID": "projects.html#firm-tie-out-tool",
+    "href": "projects.html#firm-tie-out-tool",
+    "title": "Projects",
+    "section": "Firm Tie-Out Tool",
+    "text": "Firm Tie-Out Tool\nInternal app at Shreeve Landry CPAs\nI build internal apps for the firm, including a tie-out tool used in client work."
   },
   {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Resume",
+    "title": "Clark Bikman",
     "section": "",
-    "text": "Resume details coming soon."
+    "text": "Rexburg, Idaho (Open to Relocation) · LinkedIn · GitHub"
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Clark Bikman",
+    "section": "Education",
+    "text": "Education\nBrigham Young University–Idaho, Rexburg, Idaho\nBachelor of Science, Accounting · GPA 3.67 · September 2021 – December 2026\n\nCPA Exam: planning to begin in 2027\nStudent Accounting Society, Chief Advertising Officer (2023–2024)"
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Clark Bikman",
+    "section": "Skills",
+    "text": "Skills\n\n\n\nArea\nSkills\n\n\n\n\nData\nPython, Power BI, Tableau, Quarto\n\n\nSoftware\nExcel, QuickBooks, NetSuite, ProConnect\n\n\nAccounting\nBookkeeping, Financial Accounting, GAAP, Payroll\n\n\nTax\nIndividual, Business, Trust, Nonprofit, and Gift Returns"
+  },
+  {
+    "objectID": "resume.html#professional-experience",
+    "href": "resume.html#professional-experience",
+    "title": "Clark Bikman",
+    "section": "Professional Experience",
+    "text": "Professional Experience\n\nShreeve Landry Certified Public Accountants\nOrem, Utah (Remote)\nStaff Accountant · January 2026 – Present\nJunior Staff Accountant · January 2025 – December 2025\nAccounting Intern · January 2024 – December 2024\n\nPrepared 900+ tax returns over three seasons, including individual, business, trust, nonprofit, and gift returns\nQuoted 52 new engagements in 2026 with an 88% close rate, bringing in $19,855 in new revenue through October\nMeet with new and existing clients to scope work, onboard engagements, and serve as their primary point of contact\nManage payroll from data entry through tax reporting, including a recurring client I brought on worth $6,000 per year\nBuild internal apps for the firm, including a tie-out tool used in client work"
+  },
+  {
+    "objectID": "resume.html#entrepreneurial-experience",
+    "href": "resume.html#entrepreneurial-experience",
+    "title": "Clark Bikman",
+    "section": "Entrepreneurial Experience",
+    "text": "Entrepreneurial Experience\n\nFounder, Shuttrflow LLC (shuttrflow.com)\nRexburg, Idaho · October 2026 – Present\n\nBuilt studio management software for photographers covering bookings, contracts, invoicing, and galleries\nDesigned built-in bookkeeping that posts payments automatically and produces P&L, balance sheet, and sales tax reports\nGrew it from a platform built for Rylee Bikman Photography that replaced QuickBooks and four other paid tools\n\n\n\nFounder, Ledger Works LLC\nProvo, Utah · March 2025 – Present\n\nProvide monthly bookkeeping for two small-business clients, including transaction categorization and reconciliations\nPerformed QuickBooks cleanups, resolving multi-year duplicated transactions and unmatched payments\n\n\n\nOwner, Bikman’s Lawn Service and Clark Auto Detailing\nStirling, Alberta · May 2016 – August 2021\n\nRan a lawn care business for five years and launched a local ceramic coating service; sold both before college"
+  },
+  {
+    "objectID": "resume.html#additional-experience",
+    "href": "resume.html#additional-experience",
+    "title": "Clark Bikman",
+    "section": "Additional Experience",
+    "text": "Additional Experience\n\nThird Key Holder, Jiffy Lube\nSnohomish, Washington · July 2025 – August 2025\n\nHired directly into a key holder role, trusted to open and close the store\nSupervised technicians during shifts, with authority to address conduct issues in line with company policy\n\n\n\nDelivery and Moving Crew Coordinator, Brigham Young University–Idaho\nRexburg, Idaho · August 2023 – December 2023\n\nCoordinated and secured campus deliveries, including new servers valued at over $2.1 million"
+  },
+  {
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Clark Bikman",
+    "section": "Projects",
+    "text": "Projects\nSee the Projects page for details on Bucketbook, Shuttrflow, and the Small Business Consulting Project."
   }
 ]

@@ -13,6 +13,8 @@ website:
     border: true
     left: "© 2026 Clark Bikman"
     right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/clark-bikman/
       - icon: github
         href: https://github.com/cbik6
 
@@ -26,6 +28,8 @@ website:
         file: resume.qmd
       - text: "Projects"
         file: projects.qmd
+      - icon: linkedin
+        href: https://www.linkedin.com/in/clark-bikman/
       - icon: github
         href: https://github.com/cbik6
 

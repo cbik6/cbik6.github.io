@@ -1,16 +1,25 @@
 ---
 title: "Clark Bikman"
-subtitle: "Data Science Portfolio"
+subtitle: "Accounting · Data · Software"
 toc: false
 ---
 
-Welcome! This site collects my data science work: my resume and the projects I've built outside the classroom.
+I'm an accounting student at **Brigham Young University–Idaho** (B.S. Accounting, graduating December 2026) and a Staff Accountant at **Shreeve Landry CPAs**. I plan to begin the CPA exam in 2027.
 
-## What you'll find here
+Most of my work sits where accounting meets data. I've prepared 900+ tax returns, and along the way I started building tools that make financial data easier to trust and use. These include a tie-out tool used in client work at my firm, an open-source double-entry bookkeeping app, and studio management software with built-in financial reporting.
 
-- **[Resume](resume.qmd)**: my education, experience, and technical skills
-- **[Projects](projects.qmd)**: data cleaning, analysis, visualization, and machine learning work
+This portfolio shows that work.
+
+## Highlights
+
+- **[Bucketbook](projects.qmd#bucketbook)**: an open-source, self-hosted double-entry bookkeeping app with bank feeds, reconciliation, and reports
+- **[Shuttrflow](projects.qmd#shuttrflow)**: studio management software for photographers, with bookkeeping that produces P&L, balance sheet, and sales tax reports automatically
+- **[Consumer survey analysis](projects.qmd#consulting)**: 2,500+ survey responses analyzed for a national quick-service restaurant chain
+
+## Tools I use
+
+Python · Power BI · Tableau · Quarto · Excel · QuickBooks · NetSuite
 
 ## Connect
 
-- GitHub: [github.com/cbik6](https://github.com/cbik6)
+[LinkedIn](https://www.linkedin.com/in/clark-bikman/) · [GitHub](https://github.com/cbik6) · Based in Rexburg, Idaho and open to relocation

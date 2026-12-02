@@ -1,15 +1,75 @@
 ---
-title: "Resume"
+title: "Clark Bikman"
+subtitle: "Resume"
 ---
 
-# Clark Bikman
-
-*Resume details coming soon.*
+Rexburg, Idaho (Open to Relocation) · [LinkedIn](https://www.linkedin.com/in/clark-bikman/) · [GitHub](https://github.com/cbik6)
 
 ## Education
 
-## Experience
+**Brigham Young University–Idaho**, Rexburg, Idaho  
+*Bachelor of Science, Accounting* · GPA 3.67 · `September 2021 – December 2026`
 
-## Technical Skills
+- CPA Exam: planning to begin in 2027
+- Student Accounting Society, Chief Advertising Officer (2023–2024)
 
-## Activities & Leadership
+## Skills
+
+| Area | Skills |
+|---|---|
+| **Data** | Python, Power BI, Tableau, Quarto |
+| **Software** | Excel, QuickBooks, NetSuite, ProConnect |
+| **Accounting** | Bookkeeping, Financial Accounting, GAAP, Payroll |
+| **Tax** | Individual, Business, Trust, Nonprofit, and Gift Returns |
+
+## Professional Experience
+
+### Shreeve Landry Certified Public Accountants
+Orem, Utah (Remote)
+
+*Staff Accountant* · `January 2026 – Present`  
+*Junior Staff Accountant* · `January 2025 – December 2025`  
+*Accounting Intern* · `January 2024 – December 2024`
+
+- Prepared 900+ tax returns over three seasons, including individual, business, trust, nonprofit, and gift returns
+- Quoted 52 new engagements in 2026 with an 88% close rate, bringing in $19,855 in new revenue through October
+- Meet with new and existing clients to scope work, onboard engagements, and serve as their primary point of contact
+- Manage payroll from data entry through tax reporting, including a recurring client I brought on worth $6,000 per year
+- Build internal apps for the firm, including a tie-out tool used in client work
+
+## Entrepreneurial Experience
+
+### Founder, Shuttrflow LLC ([shuttrflow.com](https://shuttrflow.com))
+Rexburg, Idaho · `October 2026 – Present`
+
+- Built studio management software for photographers covering bookings, contracts, invoicing, and galleries
+- Designed built-in bookkeeping that posts payments automatically and produces P&L, balance sheet, and sales tax reports
+- Grew it from a platform built for Rylee Bikman Photography that replaced QuickBooks and four other paid tools
+
+### Founder, Ledger Works LLC
+Provo, Utah · `March 2025 – Present`
+
+- Provide monthly bookkeeping for two small-business clients, including transaction categorization and reconciliations
+- Performed QuickBooks cleanups, resolving multi-year duplicated transactions and unmatched payments
+
+### Owner, Bikman's Lawn Service and Clark Auto Detailing
+Stirling, Alberta · `May 2016 – August 2021`
+
+- Ran a lawn care business for five years and launched a local ceramic coating service; sold both before college
+
+## Additional Experience
+
+### Third Key Holder, Jiffy Lube
+Snohomish, Washington · `July 2025 – August 2025`
+
+- Hired directly into a key holder role, trusted to open and close the store
+- Supervised technicians during shifts, with authority to address conduct issues in line with company policy
+
+### Delivery and Moving Crew Coordinator, Brigham Young University–Idaho
+Rexburg, Idaho · `August 2023 – December 2023`
+
+- Coordinated and secured campus deliveries, including new servers valued at over $2.1 million
+
+## Projects
+
+See the [Projects](projects.qmd) page for details on Bucketbook, Shuttrflow, and the Small Business Consulting Project.
