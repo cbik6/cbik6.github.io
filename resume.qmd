@@ -38,9 +38,9 @@ body-classes: inner
 :::
 
 - Prepared [900+]{#res-returns .fig-hl} tax returns over three seasons: individual, business, trust, nonprofit, and gift
-- Quoted [52]{#res-quoted .fig-hl} new engagements in 2026 with an [88%]{#res-close .fig-hl} close rate, bringing in [$19,855]{#res-revenue .fig-hl} in new revenue through October
+- Quoted [52]{#res-quoted .fig-hl} new engagements in 2026 with an [88%]{#res-close .fig-hl} close rate
 - Meet with new and existing clients to scope work, onboard engagements, and serve as their primary contact
-- Manage payroll from data entry through tax reporting, including a recurring client I brought on worth [$6,000]{#res-payroll .fig-hl} per year
+- Manage payroll from data entry through tax reporting, including a recurring client I brought on
 - Build internal apps for the firm, including a tie-out tool used in client work
 :::
 

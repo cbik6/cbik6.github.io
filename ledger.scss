@@ -66,6 +66,7 @@ $code-color: $ink;
   --rule: #{$rule};
   --pencil: #{$pencil};
   --tint: #{$tint};
+  --link-rule: #C9B4B6;
   --on-cloth: #FFFFFF;
   --on-cloth-2: #E8CDD0;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
@@ -91,6 +92,36 @@ button:focus-visible {
 }
 h1, h2, h3, h4 { text-wrap: balance; letter-spacing: -0.015em; }
 p, li { text-wrap: pretty; }
+
+/* ---------- Text links: underline draws in on hover ---------- */
+
+#quarto-content a:not(.btn-ledger):not(.sheet a):not(.anchorjs-link),
+.nav-footer a {
+  text-decoration: none;
+  background-image:
+    linear-gradient(currentColor, currentColor),
+    linear-gradient(var(--link-rule), var(--link-rule));
+  background-repeat: no-repeat;
+  background-position: 0 100%, 0 100%;
+  background-size: 0% 1.5px, 100% 1px;
+  padding-bottom: 0.08em;
+  transition: background-size 160ms var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  #quarto-content a:not(.btn-ledger):not(.sheet a):not(.anchorjs-link):hover,
+  .nav-footer a:hover {
+    background-size: 100% 1.5px, 100% 1px;
+    transition-duration: 260ms;
+  }
+}
+#quarto-content a:not(.btn-ledger):not(.sheet a):not(.anchorjs-link):focus-visible,
+.nav-footer a:focus-visible {
+  background-size: 100% 1.5px, 100% 1px;
+}
+@media (prefers-reduced-motion: reduce) {
+  #quarto-content a,
+  .nav-footer a { transition: none; }
+}
 
 /* ---------- Navbar ---------- */
 
@@ -137,6 +168,11 @@ p, li { text-wrap: pretty; }
   min-height: 3.5rem;
 }
 .nav-footer a { color: var(--ink-2); }
+.nav-footer .nav-link,
+.nav-footer .nav-item,
+.nav-footer .footer-items,
+.nav-footer-left,
+.nav-footer-left p { font-size: 0.875rem !important; }
 
 /* ---------- Shared pieces ---------- */
 
@@ -361,7 +397,7 @@ p, li { text-wrap: pretty; }
 .work-item h3 { font-size: 1.2rem; margin: 0; }
 .work-item p { margin: 0; color: var(--ink-2); }
 .work-item .tools { display: block; margin-top: 0.3rem; font-size: 0.85rem; color: var(--ink-2); }
-.work-item .go { font-weight: 600; white-space: nowrap; font-size: 0.95rem; }
+.work-item .go { font-weight: 600; white-space: nowrap; font-size: 0.95rem; justify-self: start; }
 .work-feature {
   grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
   align-items: start;
@@ -515,11 +551,15 @@ p, li { text-wrap: pretty; }
 
 /* ---------- Small screens ---------- */
 
+@media (max-width: 860px) and (min-width: 641px) {
+  .work-item { grid-template-columns: minmax(0, 12rem) minmax(0, 1fr) auto; gap: 0.5rem 1.5rem; }
+  .work-feature { grid-template-columns: minmax(0, 12rem) minmax(0, 1fr); }
+  .sheet { max-width: 40rem; }
+}
+
 @media (max-width: 860px) {
   .hero .wrap { grid-template-columns: minmax(0, 1fr); }
   .hero .lede { max-width: 32ch; }
-  .work-item, .work-feature { grid-template-columns: minmax(0, 1fr); gap: 0.35rem; }
-  .work-feature figure { grid-column: 1; margin-top: 0.75rem; }
   .closing .wrap { grid-template-columns: minmax(0, 1fr); }
 }
 
@@ -535,6 +575,8 @@ p, li { text-wrap: pretty; }
   .periods .head > :first-child { display: none; }
   .periods .row > * { font-size: 0.85rem; padding-right: 0.5rem; }
   .skills dl, .wp dl { grid-template-columns: minmax(0, 1fr); }
+  .work-item, .work-feature { grid-template-columns: minmax(0, 1fr); gap: 0.35rem; }
+  .work-feature figure { grid-column: 1; margin-top: 0.75rem; }
   .roles li { flex-direction: column; gap: 0; }
   .roles li .when { font-size: 0.82rem; }
   .skills dt, .wp dt { border-bottom: 0; padding-bottom: 0; }
@@ -551,4 +593,33 @@ p, li { text-wrap: pretty; }
   a { color: inherit; text-decoration: none; }
   .fig-hl:target { background: none; box-shadow: none; }
   .fig-hl:target::after { display: none; }
+}
+
+/* ---------- Touch: 44px targets without changing the look ---------- */
+
+@media (pointer: coarse) {
+  .band-head a,
+  .work-item .go,
+  .work-feature .links a,
+  .nav-footer a { position: relative; }
+  .band-head a::after,
+  .work-item .go::after,
+  .work-feature .links a::after,
+  .nav-footer a::after {
+    content: "";
+    position: absolute;
+    inset: -12px -6px;
+  }
+  .sheet .item { padding-block: 0.78rem; }
+  .navbar .nav-link { min-height: 44px; display: flex; align-items: center; }
+  .navbar .compact .nav-link { min-width: 44px; justify-content: center; }
+}
+
+/* ---------- Phones held sideways: keep the actions on screen ---------- */
+
+@media (max-height: 500px) and (orientation: landscape) {
+  #quarto-content > .hero { padding-block: 1.75rem 2.5rem; }
+  .hero h1 { font-size: 2.6rem; margin-bottom: 0.75rem; }
+  .hero .lede { font-size: 1.1rem; margin-bottom: 0.75rem; }
+  .hero .creds { margin-bottom: 1.1rem; }
 }
