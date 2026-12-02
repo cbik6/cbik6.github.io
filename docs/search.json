@@ -1,38 +1,38 @@
 [
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
+    "objectID": "DESIGN.html",
+    "href": "DESIGN.html",
+    "title": "Design system",
     "section": "",
-    "text": "Open-source double-entry bookkeeping app · Nov 2026 – Present\n\nPurpose\n\nBookkeeping for households and small businesses that runs on your own server.\n\nControls\n\nThe database itself refuses any transaction that doesn’t balance. Posted entries are never edited in place, and every change is logged.\n\nBank data\n\nTransactions arrive through SimpleFIN bank feeds, CSV files, or PDF statements. They wait in a review queue where rules suggest categories and match transfers.\n\nReports\n\nProfit and Loss, Balance Sheet, Budget vs. Actuals, spending trends, and net worth, with drill-down and CSV export.\n\nTools\n\nTypeScript, Next.js, PostgreSQL, Docker, Playwright, Vitest\n\nLinks\n\nSource code on GitHub\n\n\n\n\n\nThe review queue: bank transactions with suggested categories wait for approval before they post. Shown with the app’s demo data."
+    "text": "The site is styled like an accountant’s workpaper: a white sheet on a ledger-green cover, figures tied out with red-pencil tick marks, and sections closed with a double rule the way a total is.\n\n\n\n\n\n\n\n\n\n\nToken\nHex\nUse\n\n\n\n\n--ledger\n#143D30\nHero and closing fields, primary buttons, links\n\n\n--ledger-deep\n#0E2E24\nPrimary button hover\n\n\n--ink\n#17201C\nBody text, rules under table headers\n\n\n--ink-2\n#4A5852\nSecondary text on white\n\n\n--on-ledger-2\n#B9D3C6\nSecondary text on green\n\n\n--rule\n#D5DED9\nRow dividers\n\n\n--tint\n#EEF4F0\nMoney column on the results schedule\n\n\n--pencil\n#C42B1C\nTick marks, initials, active nav underline only\n\n\n\nRed is reserved for tick marks and initials. Don’t use it for anything else.\n\n\n\n\nSchibsted Grotesk (700–800) for headings and the navbar name\nPublic Sans for everything else; tabular figures only where numbers line up (.fig, .when, .periods, .roles, .fig-hl)\nCaveat only for the handwritten “CB” initials\n\nFonts are self-hosted in fonts/ (SIL Open Font License).\n\n\n\n\nSchedule (.sheet): label, figure in the tinted money column, tick. Every row links to the page that supports the figure.\nComparative statement (.periods): organizations by year, closed with .total-rule.\nWork index (.work-item): name and tools on the left, one sentence, one link. No cards.\nWorkpaper (.wp): a project as a definition list (Purpose, Controls, Reports, Tools, Links).\nButtons (.btn-ledger.solid / .line): press scales to 0.97; hover styles only on devices with a mouse.\n\n\n\n\nOne moment: the tick marks draw in on page load, staggered unevenly over about half a second. Nothing else animates beyond 150 ms color and background transitions. With reduced motion turned on, the ticks appear already drawn."
   },
   {
-    "objectID": "projects.html#bucketbook",
-    "href": "projects.html#bucketbook",
-    "title": "Projects",
+    "objectID": "DESIGN.html#color",
+    "href": "DESIGN.html#color",
+    "title": "Design system",
     "section": "",
-    "text": "Open-source double-entry bookkeeping app · Nov 2026 – Present\n\nPurpose\n\nBookkeeping for households and small businesses that runs on your own server.\n\nControls\n\nThe database itself refuses any transaction that doesn’t balance. Posted entries are never edited in place, and every change is logged.\n\nBank data\n\nTransactions arrive through SimpleFIN bank feeds, CSV files, or PDF statements. They wait in a review queue where rules suggest categories and match transfers.\n\nReports\n\nProfit and Loss, Balance Sheet, Budget vs. Actuals, spending trends, and net worth, with drill-down and CSV export.\n\nTools\n\nTypeScript, Next.js, PostgreSQL, Docker, Playwright, Vitest\n\nLinks\n\nSource code on GitHub\n\n\n\n\n\nThe review queue: bank transactions with suggested categories wait for approval before they post. Shown with the app’s demo data."
+    "text": "Token\nHex\nUse\n\n\n\n\n--ledger\n#143D30\nHero and closing fields, primary buttons, links\n\n\n--ledger-deep\n#0E2E24\nPrimary button hover\n\n\n--ink\n#17201C\nBody text, rules under table headers\n\n\n--ink-2\n#4A5852\nSecondary text on white\n\n\n--on-ledger-2\n#B9D3C6\nSecondary text on green\n\n\n--rule\n#D5DED9\nRow dividers\n\n\n--tint\n#EEF4F0\nMoney column on the results schedule\n\n\n--pencil\n#C42B1C\nTick marks, initials, active nav underline only\n\n\n\nRed is reserved for tick marks and initials. Don’t use it for anything else."
   },
   {
-    "objectID": "projects.html#shuttrflow",
-    "href": "projects.html#shuttrflow",
-    "title": "Projects",
-    "section": "Shuttrflow",
-    "text": "Shuttrflow\nStudio management software for photographers · Oct 2026 – Present\n\nPurpose\n\nRun a photography studio’s bookings, contracts, invoicing, and client galleries in one place.\n\nOrigin\n\nBuilt first for Rylee Bikman Photography, where it replaced QuickBooks and four other paid tools.\n\nBookkeeping\n\nPosts payments automatically and produces P&L, balance sheet, and sales tax reports.\n\nLinks\n\nshuttrflow.com"
+    "objectID": "DESIGN.html#type",
+    "href": "DESIGN.html#type",
+    "title": "Design system",
+    "section": "",
+    "text": "Schibsted Grotesk (700–800) for headings and the navbar name\nPublic Sans for everything else; tabular figures only where numbers line up (.fig, .when, .periods, .roles, .fig-hl)\nCaveat only for the handwritten “CB” initials\n\nFonts are self-hosted in fonts/ (SIL Open Font License)."
   },
   {
-    "objectID": "projects.html#firm-tie-out-tool",
-    "href": "projects.html#firm-tie-out-tool",
-    "title": "Projects",
-    "section": "Firm tie-out tool",
-    "text": "Firm tie-out tool\nInternal app · Shreeve Landry CPAs\n\nPurpose\n\nOne of the internal apps I build for the firm, used in client work."
+    "objectID": "DESIGN.html#components",
+    "href": "DESIGN.html#components",
+    "title": "Design system",
+    "section": "",
+    "text": "Schedule (.sheet): label, figure in the tinted money column, tick. Every row links to the page that supports the figure.\nComparative statement (.periods): organizations by year, closed with .total-rule.\nWork index (.work-item): name and tools on the left, one sentence, one link. No cards.\nWorkpaper (.wp): a project as a definition list (Purpose, Controls, Reports, Tools, Links).\nButtons (.btn-ledger.solid / .line): press scales to 0.97; hover styles only on devices with a mouse."
   },
   {
-    "objectID": "projects.html#restaurant-go-to-market-strategy",
-    "href": "projects.html#restaurant-go-to-market-strategy",
-    "title": "Projects",
-    "section": "Restaurant go-to-market strategy",
-    "text": "Restaurant go-to-market strategy\nSmall Business Consulting Project, BYU–Idaho · Sept 2026 – Dec 2026\n\nClient\n\nA national quick-service restaurant chain that wanted to grow in-store sales. I worked on a four-person student consulting team.\n\nAnalysis\n\n2,500+ consumer survey responses analyzed with AI-assisted cross-tabs. The finding: a gap between how many people knew the brand and how many visited.\n\nProposal\n\nA subscription meal pass, with pricing, break-even unit economics, and a phased rollout plan.\n\nDelivered\n\nA go-to-market guidebook, a partnership strategy, and promotional materials."
+    "objectID": "DESIGN.html#motion",
+    "href": "DESIGN.html#motion",
+    "title": "Design system",
+    "section": "",
+    "text": "One moment: the tick marks draw in on page load, staggered unevenly over about half a second. Nothing else animates beyond 150 ms color and background transitions. With reduced motion turned on, the ticks appear already drawn."
   },
   {
     "objectID": "resume.html",
@@ -81,6 +81,34 @@
     "href": "resume.html#projects",
     "title": "Clark Bikman",
     "section": "Projects",
-    "text": "Projects\nWrite-ups of Bucketbook, Shuttrflow, the firm tie-out tool, and the restaurant consulting project are on the Projects page."
+    "text": "Projects\n\n\nSmall Business Consulting Project\nSept 2026 – Dec 2026\n\nNational quick-service restaurant chain · BYU–Idaho · Rexburg, Idaho\n\nFour-person student consulting team building a go-to-market strategy to grow the client’s in-store sales\nAnalyzed 2,500+ consumer survey responses using AI-assisted cross-tabs, finding a gap between awareness and visits\nCo-developed a subscription meal pass with pricing, break-even unit economics, and a phased rollout plan\nCreated client deliverables including a go-to-market guidebook, partnership strategy, and promotional materials\n\n\n\n\nBucketbook, Open-Source Bookkeeping App\nNov 2026 – Present\n\ngithub.com/cbik6/bucketbook · Rexburg, Idaho\n\nBuilt and published a self-hosted double-entry bookkeeping app with bank feeds, reconciliation, and reports\n\n\nLonger write-ups are on the Projects page."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Open-source double-entry bookkeeping app · Nov 2026 – Present\n\nPurpose\n\nBookkeeping for households and small businesses that runs on your own server.\n\nControls\n\nThe database itself refuses any transaction that doesn’t balance. Posted entries are never edited in place, and every change is logged.\n\nBank data\n\nTransactions arrive through SimpleFIN bank feeds, CSV files, or PDF statements. They wait in a review queue where rules suggest categories and match transfers.\n\nReports\n\nProfit and Loss, Balance Sheet, Budget vs. Actuals, spending trends, and net worth, with drill-down and CSV export.\n\nTools\n\nTypeScript, Next.js, PostgreSQL, Docker, Playwright, Vitest\n\nLinks\n\nSource code on GitHub\n\n\n\n\n\nThe review queue: bank transactions with suggested categories wait for approval before they post. Shown with the app’s demo data."
+  },
+  {
+    "objectID": "projects.html#bucketbook",
+    "href": "projects.html#bucketbook",
+    "title": "Projects",
+    "section": "",
+    "text": "Open-source double-entry bookkeeping app · Nov 2026 – Present\n\nPurpose\n\nBookkeeping for households and small businesses that runs on your own server.\n\nControls\n\nThe database itself refuses any transaction that doesn’t balance. Posted entries are never edited in place, and every change is logged.\n\nBank data\n\nTransactions arrive through SimpleFIN bank feeds, CSV files, or PDF statements. They wait in a review queue where rules suggest categories and match transfers.\n\nReports\n\nProfit and Loss, Balance Sheet, Budget vs. Actuals, spending trends, and net worth, with drill-down and CSV export.\n\nTools\n\nTypeScript, Next.js, PostgreSQL, Docker, Playwright, Vitest\n\nLinks\n\nSource code on GitHub\n\n\n\n\n\nThe review queue: bank transactions with suggested categories wait for approval before they post. Shown with the app’s demo data."
+  },
+  {
+    "objectID": "projects.html#shuttrflow",
+    "href": "projects.html#shuttrflow",
+    "title": "Projects",
+    "section": "Shuttrflow",
+    "text": "Shuttrflow\nStudio management software for photographers · Oct 2026 – Present\n\nPurpose\n\nRun a photography studio’s bookings, contracts, invoicing, and client galleries in one place.\n\nOrigin\n\nBuilt first for Rylee Bikman Photography, where it replaced QuickBooks and four other paid tools.\n\nBookkeeping\n\nPosts payments automatically and produces P&L, balance sheet, and sales tax reports.\n\nLinks\n\nshuttrflow.com"
+  },
+  {
+    "objectID": "projects.html#restaurant-go-to-market-strategy",
+    "href": "projects.html#restaurant-go-to-market-strategy",
+    "title": "Projects",
+    "section": "Restaurant go-to-market strategy",
+    "text": "Restaurant go-to-market strategy\nSmall Business Consulting Project, BYU–Idaho · Sept 2026 – Dec 2026\n\nClient\n\nA national quick-service restaurant chain that wanted to grow in-store sales. I worked on a four-person student consulting team.\n\nAnalysis\n\n2,500+ consumer survey responses analyzed with AI-assisted cross-tabs. The finding: a gap between how many people knew the brand and how many visited.\n\nProposal\n\nA subscription meal pass, with pricing, break-even unit economics, and a phased rollout plan.\n\nDelivered\n\nA go-to-market guidebook, a partnership strategy, and promotional materials."
   }
 ]

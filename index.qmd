@@ -32,13 +32,13 @@ body-classes: home-page
         <span class="initials" aria-label="Prepared by Clark Bikman">CB</span>
       </div>
       <ol>
-<li><a href="resume.html#shreeve-landry"><span class="item">Tax returns prepared over three seasons</span><span class="fig">900+</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:420ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
-<li><a href="resume.html#shreeve-landry"><span class="item">New engagements I quoted in 2026</span><span class="fig">52</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:500ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
-<li><a href="resume.html#shreeve-landry"><span class="item">Close rate on those quotes</span><span class="fig">88%</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:565ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
-<li><a href="resume.html#shreeve-landry"><span class="item">New revenue from them, through October</span><span class="fig">$19,855</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:645ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
-<li><a href="resume.html#shreeve-landry"><span class="item">Recurring payroll client I brought on, per year</span><span class="fig">$6,000</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:705ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
-<li><a href="projects.html#consulting"><span class="item">Survey responses analyzed for a national restaurant chain</span><span class="fig">2,500+</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:790ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
-<li><a href="resume.html#education"><span class="item">Cumulative GPA, B.S. Accounting</span><span class="fig">3.67</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:850ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
+<li><a href="resume.html#res-returns"><span class="item">Tax returns prepared over three seasons</span><span class="fig">900+</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:420ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
+<li><a href="resume.html#res-quoted"><span class="item">New engagements I quoted in 2026</span><span class="fig">52</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:500ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
+<li><a href="resume.html#res-close"><span class="item">Close rate on those quotes</span><span class="fig">88%</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:565ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
+<li><a href="resume.html#res-revenue"><span class="item">New revenue from them, through October</span><span class="fig">$19,855</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:645ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
+<li><a href="resume.html#res-payroll"><span class="item">Recurring payroll client I brought on, per year</span><span class="fig">$6,000</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:705ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
+<li><a href="resume.html#res-survey"><span class="item">Survey responses analyzed for a national restaurant chain</span><span class="fig">2,500+</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:790ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
+<li><a href="resume.html#res-gpa"><span class="item">Cumulative GPA, B.S. Accounting</span><span class="fig">3.67</span><svg class="tick" viewBox="0 0 18 18" aria-hidden="true" style="--d:850ms"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg></a></li>
       </ol>
       <p class="legend"><svg class="tick" viewBox="0 0 18 18" aria-hidden="true"><path pathLength="1" d="M2.6 10.4c1.4 1.1 2.7 2.5 3.8 4.2C8.6 9.7 11.6 5.7 15.6 2.9"/></svg>Agreed to resume without exception. Select a line to see the source.</p>
     </div>
@@ -90,11 +90,6 @@ body-classes: home-page
         <div><h3>Shuttrflow</h3><span class="tools">shuttrflow.com</span></div>
         <p>Studio software for photographers with bookkeeping built in. It posts payments automatically and produces the P&amp;L, balance sheet, and sales tax reports.</p>
         <a class="go" href="projects.html#shuttrflow">Details</a>
-      </article>
-      <article class="work-item">
-        <div><h3>Tie-out tool</h3><span class="tools">Shreeve Landry CPAs</span></div>
-        <p>An internal app I built for the firm, used in client work.</p>
-        <a class="go" href="projects.html#tie-out">Details</a>
       </article>
       <article class="work-item">
         <div><h3>Restaurant go-to-market</h3><span class="tools">Student consulting team</span></div>

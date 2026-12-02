@@ -20,7 +20,7 @@ body-classes: inner
 :::
 [Rexburg, Idaho]{.place}
 
-- B.S. Accounting · GPA [3.67]{.fig-hl}
+- B.S. Accounting · GPA [3.67]{#res-gpa .fig-hl}
 - CPA exam: planning to begin in 2027
 - Student Accounting Society, Chief Advertising Officer (2023–2024)
 :::
@@ -37,11 +37,11 @@ body-classes: inner
 - Accounting Intern [Jan 2024 – Dec 2024]{.when}
 :::
 
-- Prepared [900+]{.fig-hl} tax returns over three seasons: individual, business, trust, nonprofit, and gift
-- Quoted [52]{.fig-hl} new engagements in 2026 with an [88%]{.fig-hl} close rate, bringing in [$19,855]{.fig-hl} in new revenue through October
+- Prepared [900+]{#res-returns .fig-hl} tax returns over three seasons: individual, business, trust, nonprofit, and gift
+- Quoted [52]{#res-quoted .fig-hl} new engagements in 2026 with an [88%]{#res-close .fig-hl} close rate, bringing in [$19,855]{#res-revenue .fig-hl} in new revenue through October
 - Meet with new and existing clients to scope work, onboard engagements, and serve as their primary contact
-- Manage payroll from data entry through tax reporting, including a recurring client I brought on worth [$6,000]{.fig-hl} per year
-- Build internal apps for the firm, including a [tie-out tool](projects.qmd#tie-out) used in client work
+- Manage payroll from data entry through tax reporting, including a recurring client I brought on worth [$6,000]{#res-payroll .fig-hl} per year
+- Build internal apps for the firm, including a tie-out tool used in client work
 :::
 
 ## Ventures {#ventures}
@@ -118,6 +118,29 @@ Data
 : Python, Power BI, Tableau, Quarto
 :::
 
-## Projects
+## Projects {#projects}
 
-Write-ups of [Bucketbook](projects.qmd#bucketbook), [Shuttrflow](projects.qmd#shuttrflow), the [firm tie-out tool](projects.qmd#tie-out), and the [restaurant consulting project](projects.qmd#consulting) are on the [Projects](projects.qmd) page.
+::: {#resume-consulting .entry}
+::: when-row
+### Small Business Consulting Project
+[Sept 2026 – Dec 2026]{.when}
+:::
+[National quick-service restaurant chain · BYU–Idaho · Rexburg, Idaho]{.place}
+
+- Four-person student consulting team building a go-to-market strategy to grow the client's in-store sales
+- Analyzed [2,500+]{#res-survey .fig-hl} consumer survey responses using AI-assisted cross-tabs, finding a gap between awareness and visits
+- Co-developed a subscription meal pass with pricing, break-even unit economics, and a phased rollout plan
+- Created client deliverables including a go-to-market guidebook, partnership strategy, and promotional materials
+:::
+
+::: {#resume-bucketbook .entry}
+::: when-row
+### Bucketbook, Open-Source Bookkeeping App
+[Nov 2026 – Present]{.when}
+:::
+[[github.com/cbik6/bucketbook](https://github.com/cbik6/bucketbook) · Rexburg, Idaho]{.place}
+
+- Built and published a self-hosted double-entry bookkeeping app with bank feeds, reconciliation, and reports
+:::
+
+Longer write-ups are on the [Projects](projects.qmd) page.

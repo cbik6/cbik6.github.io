@@ -16,7 +16,7 @@ website:
   navbar:
     background: light
     search: false
-    collapse-below: md
+    collapse: false
     left:
       - text: "Resume"
         file: resume.qmd

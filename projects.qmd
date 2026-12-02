@@ -1,8 +1,8 @@
 ---
 title: "Projects"
-subtitle: "Software and analysis I've built outside the classroom"
+subtitle: "Software I've built and analysis I've delivered"
 pagetitle: "Projects | Clark Bikman"
-description: "Bucketbook, Shuttrflow, a firm tie-out tool, and a restaurant go-to-market analysis by Clark Bikman."
+description: "Bucketbook, Shuttrflow, and a restaurant go-to-market analysis by Clark Bikman."
 body-classes: inner
 ---
 
@@ -50,15 +50,6 @@ Links
 : [shuttrflow.com](https://shuttrflow.com)
 :::
 
-::: {#tie-out .wp}
-## Firm tie-out tool
-
-[Internal app · Shreeve Landry CPAs]{.wp-sub}
-
-Purpose
-: One of the internal apps I build for the firm, used in client work.
-:::
-
 ::: {#consulting .wp}
 ## Restaurant go-to-market strategy
 
@@ -75,4 +66,9 @@ Proposal
 
 Delivered
 : A go-to-market guidebook, a partnership strategy, and promotional materials.
+:::
+
+::: {.btn-row .page-actions .page-end}
+[Message me on LinkedIn](https://www.linkedin.com/in/clark-bikman/){.btn-ledger .solid}
+[Read my resume](resume.qmd){.btn-ledger .line}
 :::
