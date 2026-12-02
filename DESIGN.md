@@ -1,18 +1,18 @@
 # Design system
 
-The site is styled like an accountant's workpaper: a white sheet on a ledger-green cover, figures tied out with red-pencil tick marks, and sections closed with a double rule the way a total is.
+The site is styled like an accountant's workpaper: a white sheet on an oxblood ledger-cloth cover, figures tied out with red-pencil tick marks, and sections closed with a double rule the way a total is.
 
 ## Color
 
 | Token | Hex | Use |
 |---|---|---|
-| `--ledger` | `#143D30` | Hero and closing fields, primary buttons, links |
-| `--ledger-deep` | `#0E2E24` | Primary button hover |
-| `--ink` | `#17201C` | Body text, rules under table headers |
-| `--ink-2` | `#4A5852` | Secondary text on white |
-| `--on-ledger-2` | `#B9D3C6` | Secondary text on green |
-| `--rule` | `#D5DED9` | Row dividers |
-| `--tint` | `#EEF4F0` | Money column on the results schedule |
+| `--cloth` | `#4A1D24` | Hero and closing fields, primary buttons, links |
+| `--cloth-deep` | `#36141A` | Primary button hover |
+| `--ink` | `#211A1B` | Body text, rules under table headers |
+| `--ink-2` | `#5B4F50` | Secondary text on white |
+| `--on-cloth-2` | `#E8CDD0` | Secondary text on oxblood |
+| `--rule` | `#E4D9D7` | Row dividers |
+| `--tint` | `#F6EEEC` | Money column on the results schedule |
 | `--pencil` | `#C42B1C` | Tick marks, initials, active nav underline only |
 
 Red is reserved for tick marks and initials. Don't use it for anything else.

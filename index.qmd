@@ -6,7 +6,7 @@ body-classes: home-page
 ---
 
 ```{=html}
-<section class="hero on-ledger" aria-labelledby="hero-name">
+<section class="hero on-cloth" aria-labelledby="hero-name">
   <div class="wrap">
     <div>
       <h1 id="hero-name">Clark Bikman</h1>
@@ -100,7 +100,7 @@ body-classes: home-page
   </div>
 </section>
 
-<section class="closing on-ledger" aria-labelledby="talk">
+<section class="closing on-cloth" aria-labelledby="talk">
   <div class="wrap">
     <div>
       <h2 id="talk">Let's talk.</h2>
